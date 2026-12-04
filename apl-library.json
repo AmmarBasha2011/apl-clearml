@@ -1,0 +1,20 @@
+{
+  "name": "clearml",
+  "package": "clearml",
+  "version": "1.0.0",
+  "title": "مكتبة clearml — مكتبة clearml للغة APL للغة APL",
+  "description": "مكتبة clearml للغة APL. كلمات عربية للغة APL تلف حزمة clearml.",
+  "entry": "clearml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clearml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clearml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clearml"
+}
